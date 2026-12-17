@@ -1,0 +1,24 @@
+{
+ "slug": "minusculas-com-hifens",
+ "date": "2027-01-04T08:00:00-03:00",
+ "status": "publicado",
+ "origem": "automação",
+ "category": "Guia",
+ "title": "Título com a busca que a pessoa faria",
+ "seo_title": "Até 60 caracteres",
+ "description": "Resumo de 140 a 160 caracteres que aparece no Google e no topo do post.",
+ "image": "/images/plataformas/empena-digital.webp",
+ "image_alt": "Descrição da foto",
+ "image_caption": "Legenda curta",
+ "keywords": [
+  "mídia exterior",
+  "São Gonçalo"
+ ],
+ "related_pages": [
+  {
+   "href": "/anuncie-em-sao-goncalo",
+   "label": "Mídias em São Gonçalo"
+  }
+ ],
+ "body_html": "<p>Texto...</p><h2>Subtítulo</h2><p>...</p><p class=\"bl-fonte\">Fonte: <a href=\"https://www.ibge.gov.br\">IBGE</a></p>"
+}
